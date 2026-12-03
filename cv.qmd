@@ -38,7 +38,7 @@ Applied research, consulting and program leadership outside the university, most
 
 {{< include _includes/record-summary.html >}}
 
-The four most recent first-authored papers (2023–2026) report my doctoral research on precision conservation in tile-drained agricultural watersheds.
+The six most recent first-authored papers (2023–2026) report my doctoral research on precision conservation in tile-drained agricultural watersheds.
 
 [Research program →](research.qmd) · [Case studies →](projects.qmd) · [Selected and complete publications →](publications.qmd)
 
@@ -68,7 +68,7 @@ The entries state my role in each case. I have not yet held a grant as principal
 
 [Browse the complete publication record →](publications.qmd)
 
-The downloadable public CV, updated October 2026, retains the detailed record of publications, professional roles, support, skills, and training.
+The downloadable public CV, updated October 2026, retains the detailed record of publications, professional roles, support, skills, and training. Papers published since then, including the two late-2026 articles in <em>Journal of Environmental Management</em> and <em>Journal of Cleaner Production</em>, are in the [online publication record](publications.qmd#publication-record) but not yet in the PDF.
 
 
 

@@ -12,6 +12,7 @@
     {"label": "Water quality & human health", "summary": "Groundwater quality and health-risk assessment for sustainable water supply.", "papers": [{"id": "pub-006", "label": "Health-risk study"}]},
     {"label": "Precision conservation decision support", "summary": "A review of spatial decision-support tools and systems for agricultural watersheds.", "papers": [{"id": "pub-004", "label": "Decision-support review"}]},
     {"label": "Conservation practice effectiveness", "summary": "Evidence on best management practices (BMPs) in tile-drained Great Lakes watersheds.", "papers": [{"id": "pub-003", "label": "BMP effectiveness review"}]},
-    {"label": "Field priorities & local needs", "summary": "Machine-learning prioritisation and alignment of precision conservation with local needs.", "papers": [{"id": "pub-002", "label": "Machine-learning study"}, {"id": "pub-001", "label": "Local-needs study"}]}
+    {"label": "Field priorities & local needs", "summary": "Machine-learning prioritisation and alignment of precision conservation with local needs.", "papers": [{"id": "pub-002", "label": "Machine-learning study"}, {"id": "pub-001", "label": "Local-needs study"}]},
+    {"label": "Nutrient source areas & conservation scenarios", "summary": "Process-based modelling with machine learning to screen nutrient source areas, and 30-year scenarios comparing combinations of practices.", "papers": [{"id": "pub-094", "label": "Source-area study"}, {"id": "pub-093", "label": "Scenario study"}]}
   ]
 }

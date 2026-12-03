@@ -290,7 +290,7 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 **Case studies.** `projects.qmd` uses the same rows for every case study (question, why it matters, methods, my role, findings or progress, relevance, links, what comes next). For the Healthy Lake Huron project, move an item from "Planned deliverables" to a findings row only after it is delivered or published, and cite it. Do not add figures or maps from published papers unless the licence allows reuse and you credit the source; if you add an image, add it to the allowed-image list in `scripts/check_site.py` and to `assets/images/manifest.json`.
 
-**Selected publications.** `publications.json` should have four to six records with `"featured": true`, each with `title`, `journal` and a one-sentence `contribution` that the paper itself supports. Home shows the first three in file order.
+**Selected publications.** `publications.json` should have four to eight records with `"featured": true`, each with `title`, `journal` and a one-sentence `contribution` that the paper itself supports. Home shows the first three in file order. Since December 2026 there are eight: the six doctoral precision-conservation papers, then one groundwater and one climate-adaptation paper. When a paper is added or removed, update the hard-coded paper counts on Home, Research, Projects (case study A), Publications ("The first six…") and the web CV.
 
 **Accuracy statements.** `scripts/check_site.py` fails the build if certain sentences disappear (see `required_text`). They are there so that status and role wording is changed on purpose. When the facts change, edit the page and the phrase in the same pull request.
 

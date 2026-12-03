@@ -22,7 +22,7 @@ def item(p,featured=False):
   role='<p class="feature-role">'+('First author' if p['first_authored'] else 'Co-author')+'</p>'
   return f'<article class="publication-feature">{role}<h3>{e(p.get("title",p["citation"]))}</h3>{journal}{contribution}{tags}{feature_link}</article>'
  attrs=f'data-category="{e(p["category"])}" data-view="{e(view(p))}" data-year="{e(p["year"])}" data-topics="{e("|".join(p["topics"]))}" data-first="{str(p["first_authored"]).lower()}"'
- citation=re.sub(r'Bodrud-Doza(?:,?\s*M\.?)?',lambda m:'<strong>'+m[0]+'</strong>',e(p['citation']))
+ citation=re.sub(r'Bodrud-?[Dd]oza(?:,?\s*M\.?)?',lambda m:'<strong>'+m[0]+'</strong>',e(p['citation']))
  return f'<article class="publication-entry" {attrs}><p class="citation">{citation}</p><div class="publication-meta">{badge}{link}</div></article>'
 featured=[p for p in records if p.get('featured')]
 for name,subset in [('featured.html',featured),('featured-home.html',featured[:3])]:
