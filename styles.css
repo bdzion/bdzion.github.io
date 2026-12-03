@@ -464,3 +464,24 @@ main.content a.button + a.button { margin-left:.6rem; }
 .mentoring-case h3 { font-size:1.3rem;margin:.2rem 0 .7rem; }
 .mentoring-case p:last-child { margin-bottom:0; }
 @media(max-width:640px){ .key-terms dl { grid-template-columns:1fr;gap:.2rem; } .key-terms dd { margin-bottom:.7rem; } }
+
+/* Footer: a visible band, page links as clear buttons, and room for the back-to-top button. */
+footer.footer .nav-footer { background:var(--soft);border-top:3px solid var(--green);color:var(--ink);padding:1.4rem 5.5rem 1.4rem 1.5rem;align-items:center;row-gap:.9rem;column-gap:1.5rem; }
+footer.footer .nav-footer .nav-footer-center { flex:1 1 auto; }
+@media(min-width:1500px) { footer.footer .nav-footer .nav-footer-center .footer-items { flex-wrap:nowrap; } }
+/* Below 1500px the Explore links take their own first row; name and profile links share the second. */
+@media(max-width:1499px) { footer.footer .nav-footer .nav-footer-center { order:-1;flex-basis:100%;padding-bottom:.9rem;border-bottom:1px solid var(--line); } }
+footer.footer .nav-footer .nav-footer-right .footer-items { flex-wrap:nowrap; }
+.nav-footer .nav-footer-left { font-size:.9rem;color:var(--muted); }
+.nav-footer .nav-footer-center,.nav-footer .nav-footer-right { font-size:.92rem; }
+.nav-footer .footer-items { flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem; }
+.nav-footer .nav-footer-center .footer-items::before { content:"Explore";font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:.35rem; }
+.nav-footer .nav-footer-center .nav-link { color:var(--green)!important;font-weight:650;background:#fff;border:1px solid #9fb5a4;border-radius:999px;padding:.38rem .95rem!important;line-height:1.3;transition:background .15s ease,color .15s ease,border-color .15s ease; }
+.nav-footer .nav-footer-center .nav-link:hover,.nav-footer .nav-footer-center .nav-link:focus-visible { background:var(--green);border-color:var(--green);color:#fff!important; }
+.nav-footer .nav-footer-right .nav-link { color:var(--green)!important;font-weight:600;text-decoration:underline;text-decoration-color:#9fb5a4;text-underline-offset:.25em;padding:.3rem .5rem!important; }
+.nav-footer .nav-footer-right .nav-link:hover { text-decoration-color:var(--green); }
+@media(max-width:991px) {
+ footer.footer .nav-footer { flex-direction:column;align-items:center;padding:1.4rem 1rem 5rem;text-align:center; }
+ .nav-footer .nav-footer-center .footer-items::before { flex-basis:100%;text-align:center;margin:0 0 .2rem; }
+ footer.footer .nav-footer .nav-footer-right .footer-items { flex-wrap:wrap; }
+}
