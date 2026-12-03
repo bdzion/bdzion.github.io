@@ -93,7 +93,7 @@ assert publication_page.count('data-publication-id=')==sum(len(m['papers']) for 
 assert {'research-publication-timeline','how-the-research-program-developed','featured-research','publication-record'}.issubset(pages[(output/'publications.html').resolve()].ids),'Missing publication section anchors'
 assert publication_page.index('id="featured-research"') < publication_page.index('Overlapping Peer-Reviewed Research Domains') < publication_page.index('Selected Publication Milestones') < publication_page.index('id="publication-record"'), 'Incorrect publication page hierarchy: selected papers, timeline, complete record'
 featured_records=[p for p in records if p.get('featured')]
-assert 4<=len(featured_records)<=6,'Select four to six featured publications'
+assert 4<=len(featured_records)<=8,'Select four to eight featured publications'
 assert all(p.get('title') and p.get('journal') and p.get('contribution') and p.get('url') for p in featured_records),'Featured publications need title, journal, contribution and link'
 assert publication_page.count('class="publication-feature"')==len(featured_records),'Featured publications are not all rendered'
 journal_records=[p for p in records if p['category'] in ('First-Authored Articles','Co-Authored Articles')]

@@ -20,7 +20,7 @@ Peer-reviewed research, other scholarly outputs and public writing are listed se
 
 <p class="eyebrow">Peer-reviewed research</p>
 
-These papers are the most relevant to my current research. The first four report my doctoral work on precision conservation. The last two show the earlier foundations in groundwater-quality assessment and in climate adaptation.
+These papers are the most relevant to my current research. The first six report my doctoral work on precision conservation, including two papers published in late 2026. The last two show the earlier foundations in groundwater-quality assessment and in climate adaptation.
 
 {{< include _includes/featured.html >}}
 

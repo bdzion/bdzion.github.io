@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-02",
+    "type": "Journal article",
+    "publisher": "Journal of Cleaner Production",
+    "title": "Precision conservation strategies for reducing nutrient losses in a tile-drained agricultural watershed: Evaluating responses and trade-offs",
+    "summary": "Our 30-year modelling study of conservation practices in Ontario’s Medway Creek watershed. Wider use of a single practice did not always help: expanded no-till increased modelled phosphorus and nitrogen losses. A combined package reduced both, with results varying from field to field.",
+    "url": "https://doi.org/10.1016/j.jclepro.2026.150122"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "Journal article",
+    "publisher": "Journal of Environmental Management",
+    "title": "Process-informed machine learning for field-level nutrient-export typologies and critical source area screening in a tile-drained agricultural watershed",
+    "summary": "We combined watershed modelling with machine learning to sort 756 farm fields by how they lose nutrients. Phosphorus losses came from a few hotspot fields, while nitrogen losses were spread widely.",
+    "url": "https://doi.org/10.1016/j.jenvman.2026.131491"
+  },
+  {
     "date": "2026-10-19",
     "type": "Public writing",
     "publisher": "The Conversation",

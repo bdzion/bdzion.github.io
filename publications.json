@@ -1,5 +1,48 @@
 [
   {
+    "id": "pub-093",
+    "category": "First-Authored Articles",
+    "citation": "Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., Shao, H., Daggupati, P., Yu, Z., Ghimire, U., DeVries, B., & Fraser, E. D. G. (2026). Precision conservation strategies for reducing nutrient losses in a tile-drained agricultural watershed: Evaluating responses and trade-offs. Journal of Cleaner Production, 588, 150122.",
+    "year": 2026,
+    "doi": "10.1016/j.jclepro.2026.150122",
+    "url": "https://doi.org/10.1016/j.jclepro.2026.150122",
+    "first_authored": true,
+    "featured": true,
+    "topics": [
+      "Agricultural Landscapes & Precision Conservation",
+      "Water Quality & Watershed Science"
+    ],
+    "title": "Precision conservation strategies for reducing nutrient losses in a tile-drained agricultural watershed: Evaluating responses and trade-offs",
+    "journal": "Journal of Cleaner Production",
+    "contribution": "Simulates single and combined conservation practices over 30 years and shows that adding more practices does not guarantee lower phosphorus and nitrogen losses, and that responses vary from field to field.",
+    "display_tags": [
+      "Conservation scenarios",
+      "Watershed modelling"
+    ]
+  },
+  {
+    "id": "pub-094",
+    "category": "First-Authored Articles",
+    "citation": "Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., Shao, H., Daggupati, P., Yu, Z., Ghimire, U., DeVries, B., & Fraser, E. D. G. (2026). Process-informed machine learning for field-level nutrient-export typologies and critical source area screening in a tile-drained agricultural watershed. Journal of Environmental Management, 420, 131491.",
+    "year": 2026,
+    "doi": "10.1016/j.jenvman.2026.131491",
+    "url": "https://doi.org/10.1016/j.jenvman.2026.131491",
+    "first_authored": true,
+    "featured": true,
+    "topics": [
+      "Agricultural Landscapes & Precision Conservation",
+      "Water Quality & Watershed Science",
+      "Geospatial & Machine Learning"
+    ],
+    "title": "Process-informed machine learning for field-level nutrient-export typologies and critical source area screening in a tile-drained agricultural watershed",
+    "journal": "Journal of Environmental Management",
+    "contribution": "Combines watershed-model outputs with machine learning to group 756 fields by nutrient-export pattern, separating localised phosphorus hotspots from more widespread nitrogen losses.",
+    "display_tags": [
+      "Critical source areas",
+      "Machine learning"
+    ]
+  },
+  {
     "id": "pub-001",
     "category": "First-Authored Articles",
     "citation": "Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., McKague, K., James, D., DeVries, B., & Fraser, E. D. G. (2026). Operationalizing precision conservation: Aligning best management practice prioritization with local needs in agricultural watersheds. International Soil and Water Conservation Research, 100688.",
@@ -23,7 +66,7 @@
   {
     "id": "pub-002",
     "category": "First-Authored Articles",
-    "citation": "Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., Thompson, M., McKague, K., James, D., DeVries, B., & Fraser, E. D. G. (2026). Advancing precision conservation through machine learning for field-level prioritization of agricultural best management practices. International Soil and Water Conservation Research, 100668.",
+    "citation": "Bodrud-Doza, M., Yang, W., Liu, Y., Yerubandi, R., Thompson, M., McKague, K., James, D., DeVries, B., & Fraser, E. D. G. (2026). Advancing precision conservation through machine learning for field-level prioritization of agricultural best management practices. International Soil and Water Conservation Research, 14(3), 100668.",
     "year": 2026,
     "doi": "10.1016/j.iswcr.2026.100668",
     "url": "https://doi.org/10.1016/j.iswcr.2026.100668",
@@ -65,7 +108,7 @@
   {
     "id": "pub-004",
     "category": "First-Authored Articles",
-    "citation": "Bodrud-Doza, M; Yang, W; Miranda, R Q; Martin, A; DeVries, B; Fraser, E D G. (2023). Towards implementing precision conservation practices in agricultural watersheds: A review of the use and prospects of Spatial Decision Support Tools and Systems. Science of the Total Environment 905C, 167118.",
+    "citation": "Bodrud-Doza, M., Yang, W., de Queiroga Miranda, R., Martin, A., DeVries, B., & Fraser, E. D. G. (2023). Towards implementing precision conservation practices in agricultural watersheds: A review of the use and prospects of spatial decision support systems and tools. Science of the Total Environment, 905, 167118.",
     "year": 2023,
     "doi": "10.1016/j.scitotenv.2023.167118",
     "url": "https://doi.org/10.1016/j.scitotenv.2023.167118",
@@ -76,7 +119,7 @@
       "Water Quality & Watershed Science",
       "Geospatial & Machine Learning"
     ],
-    "title": "Towards implementing precision conservation practices in agricultural watersheds: A review of the use and prospects of Spatial Decision Support Tools and Systems",
+    "title": "Towards implementing precision conservation practices in agricultural watersheds: A review of the use and prospects of spatial decision support systems and tools",
     "journal": "Science of The Total Environment",
     "contribution": "Proposes a decision-support framework linking environmental modelling with economic trade-offs and stakeholder knowledge.",
     "display_tags": [
@@ -205,7 +248,9 @@
     "url": "https://doi.org/10.3389/fclim.2022.944736",
     "first_authored": false,
     "featured": true,
-    "topics": [],
+    "topics": [
+      "Climate & Resilience"
+    ],
     "title": "An overview of disaster risk reduction and anticipatory action in Bangladesh",
     "journal": "Frontiers in Climate",
     "contribution": "Reviews disaster risk reduction and anticipatory action in Bangladesh; background for my developing interest in anticipatory decision-making.",
@@ -984,7 +1029,7 @@
   {
     "id": "pub-074",
     "category": "Technical Reports and Policy Contributions",
-    "citation": "Khan A. S. M., Bodrud-Doza M., Khan R. M., Siddique M. A. B., Ashadudzaman M. (2020). Mainstreaming Climate Change at BRAC.  Published by BRAC. 64 pages.",
+    "citation": "Khan A. S. M., Bodrud-Doza M., Khan R. M., Siddique M. A. B., Ashadudzaman M. (2020). Mainstreaming Climate Change at BRAC. Published by BRAC. 64 pages.",
     "year": 2020,
     "doi": null,
     "url": null,
@@ -997,7 +1042,7 @@
   {
     "id": "pub-075",
     "category": "Technical Reports and Policy Contributions",
-    "citation": "Nasir N., Rahman M. F., Bodrud-Doza M., Khan A. S. M., (2020). Climate Resilience Framework of BRAC.  Published by BRAC. 48 pages.",
+    "citation": "Nasir N., Rahman M. F., Bodrud-Doza M., Khan A. S. M. (2020). Climate Resilience Framework of BRAC. Published by BRAC. 48 pages.",
     "year": 2020,
     "doi": null,
     "url": null,
@@ -1042,7 +1087,7 @@
     "featured": false,
     "topics": [
       "Environmental Quality & Groundwater",
-      "Water Quality"
+      "Water Quality & Watershed Science"
     ]
   },
   {
@@ -1056,7 +1101,7 @@
     "featured": false,
     "topics": [
       "Environmental Quality & Groundwater",
-      "Water Quality"
+      "Water Quality & Watershed Science"
     ]
   },
   {
@@ -1068,7 +1113,23 @@
     "url": "https://www.icccad.net/publications/policy-brief/what-does-the-ipcc-working-group-ii-say-about-bangladesh-in-its-sixth-assessment-report/",
     "first_authored": false,
     "featured": false,
-    "topics": []
+    "topics": [
+      "Climate & Resilience"
+    ]
+  },
+  {
+    "id": "pub-095",
+    "category": "Selected Public and Policy Writing",
+    "citation": "Bodrud-Doza, M., & Yang, W. (19 October 2026). Tackling Lake Erie’s algal blooms requires targeted conservation strategies. The Conversation.",
+    "year": 2026,
+    "doi": null,
+    "url": "https://theconversation.com/tackling-lake-eries-algal-blooms-requires-targeted-conservation-strategies-293913",
+    "first_authored": false,
+    "featured": false,
+    "topics": [
+      "Agricultural Landscapes & Precision Conservation",
+      "Water Quality & Watershed Science"
+    ]
   },
   {
     "id": "pub-089",
@@ -1093,8 +1154,8 @@
     "first_authored": false,
     "featured": false,
     "topics": [
-      "Precision Conservation",
-      "Water Quality"
+      "Agricultural Landscapes & Precision Conservation",
+      "Water Quality & Watershed Science"
     ]
   },
   {
@@ -1223,6 +1284,8 @@
     "url": "https://www.tbsnews.net/thoughts/what-does-ipcc-say-about-bangladesh-its-sixth-assessment-report-working-group-ii-387822",
     "first_authored": false,
     "featured": false,
-    "topics": []
+    "topics": [
+      "Climate & Resilience"
+    ]
   }
 ]
