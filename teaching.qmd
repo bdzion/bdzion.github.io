@@ -4,7 +4,7 @@ description: "Teaching philosophy, University of Guelph teaching-assistant exper
 page-layout: full
 ---
 
-<p class="lead-statement">A map is an argument. I teach students to make one they can defend.</p>
+<p class="lead-statement">A good map helps people understand a place. I teach students to make maps they can explain.</p>
 
 I teach environmental questions by connecting physical processes with the decisions people make about them. My university teaching so far has been as a Graduate Teaching Assistant at the University of Guelph (September 2022–April 2024), where I led laboratories and supported assessment in undergraduate physical geography and GIS courses.
 
@@ -12,13 +12,13 @@ I teach environmental questions by connecting physical processes with the decisi
 
 ## Teaching philosophy {#teaching-philosophy}
 
-Students learn environmental science best when they work on a real question with real data and have to defend what they conclude. Three commitments follow from that.
+Students learn environmental science best when they work on a real question with real data and explain what they found. Three principles guide my teaching.
 
-<div class="cards three compact-cards"><article class="research-card"><h3>Start from a problem</h3><p>A GIS operation or a hydrological concept makes sense once it answers a question. In labs I introduce the question first (where is erosion risk highest, and why?) and then the tool that addresses it.</p></article><article class="research-card"><h3>Reason, then click</h3><p>Software changes; spatial thinking lasts. I ask students to say what they expect a result to look like before they run an analysis, and to explain any difference afterwards. Troubleshooting becomes part of the learning.</p></article><article class="research-card"><h3>Feedback students can use</h3><p>Comments on lab work should show how to improve the next submission, not only justify a grade. I write feedback that names what worked, what did not, and what to try next.</p></article></div>
+<div class="cards three compact-cards"><article class="research-card"><h3>Start from a problem</h3><p>A GIS operation or a hydrological concept makes sense once it answers a question. In labs I introduce the question first (where is erosion risk highest, and why?) and then the tool that addresses it.</p></article><article class="research-card"><h3>Think first, then use the software</h3><p>Software changes, but spatial thinking stays useful. I ask students to say what they expect a result to look like before they run an analysis, and to explain any difference afterwards. Troubleshooting becomes part of the learning.</p></article><article class="research-card"><h3>Feedback students can use</h3><p>Comments on lab work should show how to improve the next submission, not only justify a grade. I write feedback that names what worked, what did not, and what to try next.</p></article></div>
 
 I also try to make it easy to ask for help. Lab groups include students with very different levels of technical confidence, and many will not raise a hand. I move around the room and go to students, and I keep instructions available in writing as well as spoken.
 
-My professional background shapes what I bring into the classroom. Before my PhD I spent six years in climate adaptation and development work in Bangladesh, at BRAC and the International Centre for Climate Change and Development (ICCCAD). Those cases let me show students how environmental evidence is used, contested and sometimes ignored when decisions are made, alongside examples from Ontario watersheds.
+My professional background shapes what I bring into the classroom. Before my PhD I spent six years in climate adaptation and development work in Bangladesh, at BRAC and the International Centre for Climate Change and Development (ICCCAD). Those cases let me show students how environmental evidence is used, questioned and sometimes overlooked when decisions are made, alongside examples from Ontario watersheds.
 
 ## Teaching experience {#teaching-experience}
 
@@ -56,13 +56,13 @@ Students know me as Zion, the name used in these comments.
 
 ### What I changed
 
-Feedback from my first winter of lab teaching (GEOG\*1300, Winter 2023) was more mixed. Some students said I moved through lab material too quickly and did not make the requirements clear enough. I now plan pacing first: short written instructions, a worked example before students start, and deliberate pauses for questions. Comments from the following year describe the background explanations as easy to understand. The groups were different and the samples small, so I treat this as encouragement, not proof.
+Feedback from my first winter of lab teaching (GEOG\*1300, Winter 2023) was more mixed. Some students said I moved through lab material too quickly and did not make the requirements clear enough. I now plan pacing first: short written instructions, a worked example before students start, and deliberate pauses for questions. Comments from the following year describe the background explanations as easy to understand. The groups were different and the samples small, so I see this as encouraging rather than conclusive.
 
 ## Courses I can teach {#courses-i-can-teach}
 
 <div class="cards three compact-cards teach-levels"><article class="research-card"><p class="status-label">Demonstrated in the classroom</p><h3>Ready to teach now</h3><ul><li>Introductory mapping and GIS</li><li>GIS and spatial analysis</li><li>Introductory physical geography and the biophysical environment</li><li>Geomorphology and fluvial processes (laboratory components)</li></ul></article><article class="research-card"><p class="status-label">Grounded in research and practice</p><h3>Prepared to develop</h3><ul><li>Watershed hydrology and water quality</li><li>Environmental and hydrological modelling</li><li>Agricultural sustainability and conservation planning</li><li>Climate change adaptation and environmental decision-making</li><li>Research methods and spatial statistics</li></ul></article><article class="research-card"><p class="status-label">Developing</p><h3>Growing areas</h3><ul><li>Remote sensing and Earth observation</li><li>GeoAI and spatial data science</li></ul><p>I have completed professional training in these areas and am building research experience in them.</p></article></div>
 
-The first group rests on courses I have supported as a teaching assistant. The second draws on my research and professional record. At graduate level I could contribute to seminars on environmental modelling, spatial decision support and research design.
+The first group is based on courses I have supported as a teaching assistant. The second draws on my research and professional record. At graduate level I could contribute to seminars on environmental modelling, spatial decision support and research design.
 
 ## Mentoring {#mentoring}
 
@@ -72,7 +72,7 @@ My mentoring experience comes from four settings: mentoring a summer research st
 
 <figure class="feedback-card"><blockquote>“I had the opportunity of seeing his work on a project from the very early planning stages through to its completion. … It’s been a pleasure learning from you, Zion!”</blockquote><figcaption>Mckenna Thompson, summer research student, 2025 · LinkedIn recommendation, September 2025</figcaption></figure>
 
-As a supervisor I would build on that experience: give students a defined question within the [research program](research.qmd#five-year-program), early experience with real partner data, regular written feedback, and authorship when their contribution earns it.
+As a supervisor I would build on that experience: give students a defined question within the [research program](research.qmd#five-year-program), early experience with real partner data, regular written feedback, and authorship when they contribute substantially to a paper.
 
 ## Teaching materials {#teaching-materials}
 
