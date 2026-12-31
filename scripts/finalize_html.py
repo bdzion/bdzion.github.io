@@ -15,6 +15,7 @@ def safe(match):
  replacement='rel="'+' '.join(values)+'"'
  return tag[:rel.start()]+replacement+tag[rel.end():] if rel else tag[:-1]+' '+replacement+'>'
 for file in root.glob('*.html'):
+ if file.name=='research-journey.html':continue  # redirect stub
  text=file.read_text(encoding='utf-8')
  text=re.sub(r'<a\b[^>]*>',safe,text,flags=re.I)
  if file.name=='404.html':

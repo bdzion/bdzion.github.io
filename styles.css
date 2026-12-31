@@ -485,3 +485,7 @@ footer.footer .nav-footer .nav-footer-right .footer-items { flex-wrap:nowrap; }
  .nav-footer .nav-footer-center .footer-items::before { flex-basis:100%;text-align:center;margin:0 0 .2rem; }
  footer.footer .nav-footer .nav-footer-right .footer-items { flex-wrap:wrap; }
 }
+
+/* CV downloads, and links inside case-link descriptions. */
+.cv-downloads { margin-top:1rem; }
+.case-links a.inline-link { font:inherit;color:var(--green); }

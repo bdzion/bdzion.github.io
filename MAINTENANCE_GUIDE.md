@@ -9,11 +9,11 @@ Your live site is https://bdzion.github.io. The source repository is `bdzion/bdz
 3. Click **Commit changes** with a clear description. Choose a new branch and open a pull request for every edit. Wait for the build/check to pass, review the change, then merge.
 4. Open **Actions**, wait for a green deployment, and check the live page. A pull request builds but does not publish before merging.
 
-Page map: `index.qmd` = Home; `research.qmd` = Research (REAL Decision Lab); `projects.qmd` = Research case studies; `teaching.qmd` = Teaching and Mentoring; `research-journey.qmd` = Journey; `experience.qmd` = Experience; `publications.qmd` = Publications introduction; `cv.qmd` = web CV; `collaboration.qmd` = Collaboration; `contact.qmd` = Contact. Navigation and metadata live in `_quarto.yml`; appearance lives in `styles.css`.
+Page map: `index.qmd` = Home; `research.qmd` = Research (REAL Decision Lab); `projects.qmd` = Research case studies; `teaching.qmd` = Teaching and Mentoring; `experience.qmd` = Experience; `publications.qmd` = Publications introduction; `cv.qmd` = web CV; `collaboration.qmd` = Collaboration; `contact.qmd` = Contact. Navigation and metadata live in `_quarto.yml`; appearance lives in `styles.css`.
 
 ## B. Update the current position and homepage
 
-Edit the appointment and affiliation in `index.qmd`, then the corresponding entries in `experience.qmd` and `cv.qmd`. The confirmed Postdoctoral Scholar start is **September 2026**. Update your master CV and follow J to export and replace the PDF separately. Keep the homepage's direction cards brief and label emerging work clearly. Link to Scholar for current metrics rather than adding fixed publication/citation totals.
+Edit the appointment and affiliation in `index.qmd`, then the corresponding entries in `experience.qmd` and `cv.qmd`. The confirmed Postdoctoral Scholar start is **September 2026**. Update your master CV and follow J to export and replace the PDF separately. Keep the homepage's direction cards brief and label emerging work clearly. Citation figures live in `scholar-metrics.json`: update the three numbers and the `as_of` date together, from Google Scholar. Publication counts are generated from `publications.json`.
 
 ### Adjust the homepage headshot
 
@@ -60,7 +60,7 @@ The owner confirmed on 7 October 2026 that Mitacs is the current postdoctoral pr
 1. Start from `ResearchJourney - only.jpg`, keeping the complete frame and original aspect ratio.
 2. Export a compressed WebP with EXIF/GPS metadata removed; use the existing derivative filename.
 3. Replace `assets/images/journey/research-journey.webp` on GitHub.
-4. Update its width/height, alt text, and caption in `research-journey.qmd` and the inventory in `assets/images/manifest.json`.
+4. Update its width/height, alt text, and caption in `publications.qmd` and the inventory in `assets/images/manifest.json`.
 5. Confirm the three phase panels remain visible without clicking. Run the site check: it enforces the portrait/journey/one-leadership-image policy.
 
 The site photos are the homepage portrait, this journey image, and one professional consultation image on Experience. Keep originals outside the repository. Do not add galleries or personal/family photographs.
@@ -140,7 +140,7 @@ The **manually reviewed PDF is the canonical downloadable CV**. On 9 October 202
 2. Review every page, appointment date, publication, project status and contact link. Keep public information only.
 3. In the repository's `assets` folder, use **Add file → Upload files** and replace `Md_Bodrud_Doza_Academic_CV.pdf` using exactly that filename.
 4. Use a new branch and pull request, wait for the site checks, review the download, then merge. Confirm the live PDF is the new version after deployment.
-5. Update the `?v=` version on the download links in `index.qmd` and `cv.qmd` when replacing the PDF, so browsers request the new version. The asset filename stays unchanged.
+5. Three PDFs are offered on the CV page: the full academic CV, a short CV and a résumé. Update all three when a fact changes. Update the `?v=` version on the download links in `cv.qmd` when replacing the PDF, so browsers request the new version. The asset filename stays unchanged.
 6. If factual details changed, update the concise summaries in `index.qmd`, `cv.qmd` and other relevant pages. Update `publications.json` separately for new or corrected publications; it does not rebuild the PDF.
 
 The old `assets/cv-content.json` was removed because it is no longer the CV master. `scripts/build_cv.py` is now a safe retired entry point: running it stops with an explanation and never writes the PDF. Earlier versions remain recoverable through GitHub history. Do not restore or run an older generator against the canonical filename. Quarto and Actions only copy the reviewed PDF; they never regenerate it. No ReportLab installation is needed.
@@ -168,9 +168,9 @@ Never upload the original private Word CV, home address, private phone numbers, 
 
 The main teaching account lives in `teaching.qmd`; Home, the web CV and Experience link there. Experience keeps a short summary under the `#teaching-and-mentoring` anchor so older links still work. Keep documented GTA responsibilities distinct from future teaching interests and goals. Replace quotes only with accurately attributed feedback from your own evaluations. The sample teaching dossier (by another scholar) is a structural reference; its courses, certifications, syllabi, and student comments do not belong in your record.
 
-Use a small number of short anonymous quotes from your own evaluations, each with course and term. Rating counts must be copied from the official feedback report and state the number of respondents; the Winter 2024 GEOG*3480 figures are 14/14, 13/14, 13/14 and 11/14. Do not publish evaluation screenshots or the full reports: they include comments about instructors and course design. The course table lists what you supported as a Graduate Teaching Assistant. The owner confirmed on 12 November 2026 that this includes both GEOG*1300 and GEOG*1350; the reviewed CV PDF lists only GEOG*1350, so add GEOG*1300 to the master CV at its next revision. Keep the table as it is; change "instructor of record" wording only after you hold such an appointment, and update `required_text` in `scripts/check_site.py` at the same time. "Courses I can teach" has three groups (demonstrated, grounded in research, developing): move an item up only when the record supports it.
+Use a small number of short anonymous quotes from your own evaluations, each with course and term. Rating counts must be copied from the official feedback report and state the number of respondents; the Winter 2024 GEOG*3480 figures are 14/14, 13/14, 13/14 and 11/14. Do not publish evaluation screenshots or the full reports: they include comments about instructors and course design. The course table lists what you supported as a Graduate Teaching Assistant. The owner confirmed on 12 November 2026 that this includes both GEOG*1300 and GEOG*1350. Keep the table as it is; change "instructor of record" wording only after you hold such an appointment, and update `required_text` in `scripts/check_site.py` at the same time. "Courses I can teach" has three groups (demonstrated, grounded in research, developing): move an item up only when the record supports it.
 
-**Mentoring.** The Mentoring section names one mentee, Mckenna Thompson (summer research student, 2025; co-author of the 2026 *International Soil and Water Conservation Research* paper, doi:10.1016/j.iswcr.2026.100668). Her quote is a short excerpt from her public LinkedIn recommendation (September 2025), attributed to her by name. She agreed to be named and quoted (confirmed by the owner, 14 November 2026); her role was data preparation, fieldwork and GIS analysis. Unlike the anonymous evaluation quotes, a named quote needs the person's agreement; remove it if she asks, and update her current position if it changes. Mentoring a summer student is not formal supervision, so keep "not yet formally supervised" until you hold a formal supervisory role.
+**Mentoring.** The Mentoring section names one mentee, Mckenna Thompson (summer research student, 2025; co-author of the 2026 *International Soil and Water Conservation Research* paper, doi:10.1016/j.iswcr.2026.100668). Her quote is a short excerpt from her public LinkedIn recommendation (September 2025), attributed to her by name. She agreed to be named and quoted (confirmed by the owner, 14 November 2026); her role was data preparation, fieldwork and GIS analysis. Unlike the anonymous evaluation quotes, a named quote needs the person's agreement; remove it if she asks, and update her current position if it changes. Mentoring a summer student is not formal supervision, so keep calling it mentoring until you hold a formal supervisory role.
 
 **Plain-language aids.** Each case study in `projects.qmd` opens with an "In brief" box (`<div class="in-brief">`) of two or three sentences in everyday words; keep its status consistent with the case-status line beneath it. `research.qmd` has a collapsible "Key terms in plain language" panel (`#key-terms`), linked from the case-studies introduction. Add a term there when a new technical word appears in a summary or case study.
 
@@ -282,11 +282,11 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 ## U. Maintain the faculty-recruitment pages
 
-**Navigation.** `_quarto.yml` holds the five primary links (Research, Publications, Teaching, CV, Contact) and the footer links (Case studies, Research journey, Experience, Collaboration). Keep the primary list short; add secondary pages to the footer.
+**Navigation.** `_quarto.yml` holds the five primary links (Research, Publications, Teaching, CV, Contact) and the footer links (Case studies, Experience, Collaboration). Keep the primary list short; add secondary pages to the footer.
 
 **Homepage.** `index.qmd` runs in this order: hero with two buttons, the four-item glance strip, three pillar cards, case-study links, selected publications, the teaching/recognition/service cards, Updates, contact. The "Scholarly record" item is generated from `publications.json`; do not type the counts by hand.
 
-**Research pillars and status ledger.** In `research.qmd`, each pillar ends with an "Evidence" line. Keep it literal: say what is published, what is funded, and what is not. The "Status of the work" ledger has four groups: Completed · published, Active · funded, Submitted · not confirmed, Developing ideas. When a proposal is decided, move its item to the right group (or delete it) and update `collaboration.qmd`, `cv.qmd` and `projects.qmd` together. The five-year section is a plan; keep it worded as one.
+**Research pillars and status ledger.** In `research.qmd`, each pillar ends with an "Evidence" line. Keep it literal: say what is published, what is funded, and what is not. The "Status of the work" ledger has four groups: Completed · published, Active · funded, Submitted · decision pending, Developing ideas. When a proposal is decided, move its item to the right group (or delete it) and update `collaboration.qmd`, `cv.qmd` and `projects.qmd` together. The five-year section is a plan; keep it worded as one.
 
 **Case studies.** `projects.qmd` uses the same rows for every case study (question, why it matters, methods, my role, findings or progress, relevance, links, what comes next). For the Healthy Lake Huron project, move an item from "Planned deliverables" to a findings row only after it is delivered or published, and cite it. Do not add figures or maps from published papers unless the licence allows reuse and you credit the source; if you add an image, add it to the allowed-image list in `scripts/check_site.py` and to `assets/images/manifest.json`.
 
@@ -314,6 +314,6 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 **Behaviour without JavaScript.** All content stays readable. The chart shows as labelled bars, and the copy buttons, quick filters, section highlighting and back-to-top button simply do not appear. Motion respects the reduced-motion setting.
 
-**Publications introduction.** `publications.qmd` opens with a statement of how the research evolved and the journey photograph (the same file used on Research Journey), then the by-year chart. The article counts appear on Home and the CV page only. Keep the statement consistent with `research-journey.qmd`.
+**Publications introduction.** `publications.qmd` opens with a statement of how the research evolved and the journey photograph, then the by-year chart. The article counts appear on Home and the CV page only.
 
 **Professional experience on the CV page.** `cv.qmd#professional-experience` lists the seven roles outside the university, each with a link to the organisation's official site. It repeats the roles in `experience.qmd` in shorter form; when a role, date or link changes, edit both pages and the master CV.

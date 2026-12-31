@@ -6,15 +6,15 @@ Academic website of a Postdoctoral Scholar at the University of Guelph. REAL Dec
 
 ## Faculty-recruitment structure (November 2026)
 
-Primary navigation is Research · Publications · Teaching · CV · Contact; the name links to Home. Case studies, Research journey, Experience and Collaboration are linked from the footer and from within pages. No public URL was removed.
+Primary navigation is Research · Publications · Teaching · CV · Contact; the name links to Home. Case studies, Experience and Collaboration are linked from the footer and from within pages. The former Research journey page was merged into Publications in December 2026; its old address redirects there.
 
 - `index.qmd`: position, expertise, record and teaching at a glance; three research pillars; case-study links; selected publications; teaching, recognition and service.
 - `research.qmd`: three pillars, the Observe → Understand → Plan → Decide & Learn framework, a status ledger (published / active / submitted / developing) and a five-year plan.
-- `projects.qmd`: three case studies (published PhD research, the active Healthy Lake Huron project, and a future research plan).
+- `projects.qmd`: four case studies (published PhD research, the active Healthy Lake Huron project, food-system stress testing, and a future research plan).
 - `teaching.qmd`: philosophy, courses supported as a Graduate Teaching Assistant, student-feedback evidence, courses I can teach, mentoring.
 - `_includes/record-summary.html` and `_includes/record-glance.html` are generated from `publications.json`; the article counts on Home, Publications and CV cannot drift from the list.
 
-`scripts/check_site.py` now also requires the primary navigation on every page, the section anchors other pages link to, four to eight featured publications, and a set of accuracy statements (for example that REAL Decision Lab is a developing program, that planned outputs are not delivered, and that the teaching role was Graduate Teaching Assistant). If you change one of those statements because the facts changed, update the matching phrase in `required_text` in the same pull request. See maintenance guide section U.
+`scripts/check_site.py` now also requires the primary navigation on every page, the section anchors other pages link to, four to eight featured publications, and a set of accuracy statements (for example that REAL Decision Lab is a developing program, that Healthy Lake Huron outputs are planned, and that the teaching role was Graduate Teaching Assistant). If you change one of those statements because the facts changed, update the matching phrase in `required_text` in the same pull request. See maintenance guide section U.
 
 The active Mitacs Accelerate project works with Healthy Lake Huron partners; Ausable Bayfield Conservation Authority (ABCA) is the formal Mitacs partner. Earth observation, GeoAI, and food-system resilience are developing research directions.
 
@@ -24,7 +24,7 @@ Live site: https://bdzion.github.io
 
 ## Edit the website
 
-Each page is a separate Quarto Markdown file. Edit text in `index.qmd`, `research.qmd`, `projects.qmd`, `teaching.qmd`, `research-journey.qmd`, `experience.qmd`, `publications.qmd`, `cv.qmd`, `collaboration.qmd`, or `contact.qmd`. Navigation, site metadata, and footer links are in `_quarto.yml`; colours, spacing, and responsive layout are in `styles.css`.
+Each page is a separate Quarto Markdown file. Edit text in `index.qmd`, `research.qmd`, `projects.qmd`, `teaching.qmd`, `experience.qmd`, `publications.qmd`, `cv.qmd`, `collaboration.qmd`, or `contact.qmd`. Navigation, site metadata, and footer links are in `_quarto.yml`; colours, spacing, and responsive layout are in `styles.css`.
 
 You can edit these files directly on GitHub. Use a new branch and pull request for every edit. Review the passing build before merging; merging to `main` publishes automatically. Pull requests build and check without deploying.
 
@@ -38,7 +38,7 @@ Categories follow the supplied CV: First-Authored Articles, Co-Authored Articles
 
 ## Replace or update the CV
 
-The manually reviewed `assets/Md_Bodrud_Doza_Academic_CV.pdf` is the canonical download. The owner's finalized eight-page PDF, supplied 9 October 2026, retains its original text and layout using this stable filename. Its link areas were tightened to visible link text, preserving the useful destinations. Update the master document outside the repository, export/review every page, then replace the PDF through a pull request. Update the web summaries and `publications.json` separately when facts change; Quarto does not regenerate the CV.
+The manually reviewed `assets/Md_Bodrud_Doza_Academic_CV.pdf` is the canonical download. It was replaced on 31 December 2026 by a ten-page version, together with a three-page `assets/Md_Bodrud_Doza_Short_CV.pdf` and a two-page `assets/Md_Bodrud_Doza_Resume.pdf`. When a fact changes, update all three. Update the master document outside the repository, export/review every page, then replace the PDF through a pull request. Update the web summaries and `publications.json` separately when facts change; Quarto does not regenerate the CV.
 
 The stale `assets/cv-content.json` was removed. `scripts/build_cv.py` is a retired entry point that stops without writing a file, preventing accidental replacement of the final PDF. See maintenance guide section J. No PDF-generation library is needed.
 
@@ -76,7 +76,7 @@ First obtain a domain and configure its DNS using GitHub's current custom-domain
 
 ## Content conventions
 
-The supplied Website Content document controlled the public wording and research framing. The public academic CV supplied the historical record. The postdoctoral appointment begins September 2026, as confirmed by the owner. Publication and citation totals are omitted as headline metrics; Google Scholar provides current citation information. The site uses Canadian prose conventions while preserving published titles. There is no analytics or tracking code and no third-party font dependency. This is a personal research website and does not use official university branding.
+The supplied Website Content document controlled the public wording and research framing. The public academic CV supplied the historical record. The postdoctoral appointment begins September 2026, as confirmed by the owner. Citation figures come from `scholar-metrics.json` and always appear with their source and date. The site uses Canadian prose conventions while preserving published titles. There is no analytics or tracking code and no third-party font dependency. This is a personal research website and does not use official university branding.
 
 ## Research and teaching content
 
@@ -84,7 +84,7 @@ The Research tab leads to the REAL Decision Lab research-program page. `updates.
 
 ## Academic website refinement
 
-The Research page uses OBSERVE → UNDERSTAND → PLAN → DECIDE & LEARN, with a five-step adaptive return loop. Its "Status of the work" ledger (`#current-and-developing-projects`) has four groups: Completed · published, Active · funded, Submitted · not confirmed, and Developing ideas. It replaced the earlier five project cards in the November 2026 redesign. `updates.json` retains news records; the renderer displays only the three newest. Experience groups academic/applied research and climate/development/leadership, with teaching kept on the same page. Featured publication cards retain exact titles and show journal/year before the contribution. The web CV is a concise overview with one main download button. The publication system and Quarto/GitHub Pages architecture are preserved. Shared links use a landscape preview and page-specific search metadata; deployment is restricted to the main branch.
+The Research page uses OBSERVE → UNDERSTAND → PLAN → DECIDE & LEARN, with a five-step adaptive return loop. Its "Status of the work" ledger (`#current-and-developing-projects`) has four groups: Completed · published, Active · funded, Submitted · decision pending, and Developing ideas. It replaced the earlier five project cards in the November 2026 redesign. `updates.json` retains news records; the renderer displays only the three newest. Experience groups academic/applied research and climate/development/leadership, with teaching kept on the same page. Featured publication cards retain exact titles and show journal/year before the contribution. The web CV is a concise overview with one main download button. The publication system and Quarto/GitHub Pages architecture are preserved. Shared links use a landscape preview and page-specific search metadata; deployment is restricted to the main branch.
 
 The publication timeline uses journal articles and book chapters for its overlapping domain bands, followed by selected DOI-linked milestones. The complete record and filters still include all output categories. Featured contributions explain the studies' findings or methods without changing formal titles/citations. The supplied lab logo appears only beside the Research Lab name. Collaboration has compact section shortcuts and concise proposal wording.
 

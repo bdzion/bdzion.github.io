@@ -1,5 +1,6 @@
 """Generate accessible publication HTML from the single JSON source."""
 import json,html,re
+from datetime import date
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 records=json.loads((root/'publications.json').read_text(encoding='utf-8'))
@@ -33,8 +34,12 @@ first=sum(1 for p in journal if p['first_authored'])
 chapters=sum(1 for p in records if p['category']=='Book Chapters')
 summary=f'{len(journal)} peer-reviewed journal articles, {first} of them first-authored, and {chapters} book chapters.'
 # Quarto includes must stand on their own line, so each file is a complete block.
-(root/'_includes/record-summary.html').write_text(f'<p class="record-summary">{summary}</p>',encoding='utf-8')
-(root/'_includes/record-glance.html').write_text(f'<div><dt>Scholarly record</dt><dd>{summary} <a href="publications.qmd">Publications →</a></dd></div>',encoding='utf-8')
+# Citation metrics always appear with their source and date. Update scholar-metrics.json.
+m=json.loads((root/'scholar-metrics.json').read_text(encoding='utf-8'))
+day=date.fromisoformat(m['as_of'])
+metrics=f'{m["citations"]:,} citations, h-index {m["h_index"]} (<a href="{e(m["url"])}">{e(m["source"])}</a>, {day.day} {day:%B %Y}).'
+(root/'_includes/record-summary.html').write_text(f'<p class="record-summary">{summary} {metrics}</p>',encoding='utf-8')
+(root/'_includes/record-glance.html').write_text(f'<div><dt>Scholarly record</dt><dd>{summary} {metrics} <a href="publications.qmd">Publications →</a></dd></div>',encoding='utf-8')
 # Peer-reviewed output by year. Readable as text; site.js makes each year a filter button.
 scholarly=[p for p in records if p['category'] in ('First-Authored Articles','Co-Authored Articles','Book Chapters') and p['year'] is not None]
 years=range(min(p['year'] for p in scholarly),max(p['year'] for p in scholarly)+1)
