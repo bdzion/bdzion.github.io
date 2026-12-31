@@ -25,8 +25,11 @@ class Page(HTMLParser):
         if tag=='a' and a.get('target')=='_blank' and not {'noopener','noreferrer'}.issubset(set(a.get('rel','').split())):self.bad_rel.append(a.get('href'))
         if tag in ['h1','h2','h3','h4','h5','h6']:self.headings.append(int(tag[1]))
 errors=[]; pages={}
+# Old addresses kept as redirect stubs (Quarto aliases); not full pages.
+redirects={'research-journey.html':'publications.html'}
 base=re.search(r'^\s*site-url:\s*(\S+)',(root/'_quarto.yml').read_text(encoding='utf-8'),re.M)[1].rstrip('/')
 for f in output.glob('*.html'):
+    if f.name in redirects:continue
     p=Page(); p.feed(f.read_text(encoding='utf-8')); pages[f.resolve()]=p
     if p.duplicate_ids:errors.append(f'{f.name}: duplicate IDs {p.duplicate_ids}')
     if not p.lang or not p.lang.startswith('en'):errors.append(f'{f.name}: missing English language')
@@ -43,10 +46,10 @@ for f in output.glob('*.html'):
     if p.bad_images:errors.append(f'{f.name}: missing image alt {p.bad_images}')
     if p.bad_rel:errors.append(f'{f.name}: unsafe new-tab links {p.bad_rel}')
     if f.name=='404.html' and not {base+'/',base+'/research.html'}.issubset(set(p.links)):errors.append('404.html: missing recovery links')
-    allowed={'index.html':['assets/portrait.webp','assets/images/research/field-monitoring-site.webp'],'projects.html':['assets/images/research/field-monitoring-site.webp'],'publications.html':['assets/images/journey/research-journey.webp'],'research.html':['assets/lab-logo.webp'],'research-journey.html':['assets/images/journey/research-journey.webp'],'experience.html':['assets/images/experience/leadership-consultation.webp']}.get(f.name,[])
+    allowed={'index.html':['assets/portrait.webp','assets/images/research/field-monitoring-site.webp'],'projects.html':['assets/images/research/field-monitoring-site.webp'],'publications.html':['assets/images/journey/research-journey.webp'],'research.html':['assets/lab-logo.webp'],'experience.html':['assets/images/experience/leadership-consultation.webp']}.get(f.name,[])
     if p.images!=allowed:errors.append(f'{f.name}: unexpected image under the portrait/field-site/journey/one-leadership-photo/lab-logo policy: {p.images}')
     text=f.read_text(encoding='utf-8')
-    for forbidden in ['7,000+','60+','h-index','2026 – Present','{{< include']:
+    for forbidden in ['7,000+','60+','2026 – Present','{{< include']:
         if forbidden in text:errors.append(f'{f.name}: stale or unrendered content {forbidden}')
 for f,p in pages.items():
     for link in p.links:
@@ -56,19 +59,21 @@ for f,p in pages.items():
         if not target.is_relative_to(output.resolve()):errors.append(f'{f.name}: link escapes site {link}');continue
         if not target.exists():errors.append(f'{f.name}: broken link {link}')
         elif u.fragment and target in pages and unquote(u.fragment) not in pages[target].ids:errors.append(f'{f.name}: broken anchor {link}')
-expected={'index.html','research.html','projects.html','teaching.html','research-journey.html','experience.html','publications.html','cv.html','collaboration.html','contact.html','404.html'}
+expected={'index.html','research.html','projects.html','teaching.html','experience.html','publications.html','cv.html','collaboration.html','contact.html','404.html'}
 if not expected.issubset({p.name for p in pages}):errors.append('Missing required pages')
+for old,new in redirects.items():
+    if not (output/old).exists() or new not in (output/old).read_text(encoding='utf-8'):errors.append(f'{old}: missing redirect to {new}')
 # Faculty-recruitment structure: primary navigation, stable anchors, and status wording.
 def page(name):return pages[(output/name).resolve()]
 def source(name):return (output/name).read_text(encoding='utf-8')
 for name in expected-{'404.html'}:
     for target in ['research.html','publications.html','teaching.html','cv.html','contact.html']:
         if not any(urlsplit(l).path.endswith(target) for l in page(name).links):errors.append(f'{name}: primary navigation is missing {target}')
-required_ids={'index.html':{'problem-to-solution','career-path'},'research.html':{'research-pillars','four-connected-research-areas','current-and-developing-projects','current-project-healthy-lake-huron','five-year-program','case-studies','area-observe','area-understand','area-design','area-learn'},'projects.html':{'precision-conservation','healthy-lake-huron','environmental-intelligence'},'teaching.html':{'teaching-philosophy','teaching-experience','teaching-effectiveness','courses-i-can-teach','mentoring','teaching-materials'},'experience.html':{'teaching-and-mentoring','academic-applied-research','climate-development-leadership'},'cv.html':{'selected-awards','teaching','academic-service','short-biography','short-bio','professional-experience'},'contact.html':{'contact-email'}}
+required_ids={'index.html':{'problem-to-solution','career-path'},'research.html':{'research-pillars','four-connected-research-areas','current-and-developing-projects','current-project-healthy-lake-huron','five-year-program','case-studies','code-and-tools','area-observe','area-understand','area-design','area-learn'},'projects.html':{'precision-conservation','healthy-lake-huron','food-system-stress-testing','environmental-intelligence'},'teaching.html':{'teaching-philosophy','teaching-experience','teaching-effectiveness','courses-i-can-teach','mentoring','teaching-materials'},'experience.html':{'teaching-and-mentoring','academic-applied-research','climate-development-leadership'},'cv.html':{'selected-awards','teaching','academic-service','short-biography','short-bio','professional-experience'},'contact.html':{'contact-email'}}
 for name,ids in required_ids.items():
     if not ids.issubset(page(name).ids):errors.append(f'{name}: missing section anchors {sorted(ids-page(name).ids)}')
 # Statements that keep roles and project status accurate must not be dropped silently.
-required_text={'research.html':['A developing research program','not yet a staffed laboratory','funding is not confirmed','no award is confirmed'],'projects.html':['None has been delivered yet','No results are reported in this section','no award is confirmed'],'teaching.html':['not yet been an instructor of record','Graduate Teaching Assistant','GEOG*3480','GEOG*2480','GEOG*2000','GEOG*3000','not yet formally supervised'],'cv.html':['not yet held a grant as principal investigator']}
+required_text={'research.html':['A developing research program','Submitted · decision pending','Planned outputs are'],'projects.html':['Planned deliverables','Developing · research plan','not forecasts','under review'],'teaching.html':['Graduate Teaching Assistant','Course design and lectures were the responsibility of the course instructors','GEOG*3480','GEOG*2480','GEOG*2000','GEOG*3000'],'cv.html':['The entries state my role in each case','under review','application submitted']}
 for name,phrases in required_text.items():
     for phrase in phrases:
         if phrase not in source(name):errors.append(f'{name}: missing required accuracy statement "{phrase}"')
@@ -103,7 +108,11 @@ assert publication_page.count('<li data-year=')==max(chart_years)-min(chart_year
 assert publication_page.count('data-topic=')==5 and 'class="quick-filters"' in publication_page,'Missing publication quick filters'
 for name in ['index.html','cv.html']:
     assert summary in (output/name).read_text(encoding='utf-8'),f'{name}: publication summary does not match publications.json'
-cv_pdf=output/'assets/Md_Bodrud_Doza_Academic_CV.pdf'
-assert cv_pdf.exists() and cv_pdf.read_bytes().startswith(b'%PDF-'), 'Missing canonical CV download'
+for name in ['Academic_CV','Short_CV','Resume']:
+    cv_pdf=output/f'assets/Md_Bodrud_Doza_{name}.pdf'
+    assert cv_pdf.exists() and cv_pdf.read_bytes().startswith(b'%PDF-'), f'Missing CV download {name}'
+# Citation metrics must always carry their source and date.
+for name in ['index.html','cv.html']:
+    assert re.search(r'citations, h-index \d+ \(<a [^>]*>Google Scholar</a>, \d+ \w+ \d{4}\)',(output/name).read_text(encoding='utf-8')),f'{name}: citation metrics need a source and date'
 if errors:raise SystemExit('\n'.join(errors))
 print(f'Passed: {len(pages)} pages, internal links and anchors, headings, alt text, metadata, and {len(records)} publication records')

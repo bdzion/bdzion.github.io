@@ -6,7 +6,7 @@ page-layout: full
 
 <p class="lead-statement">A map is an argument. I teach students to make one they can defend.</p>
 
-I teach environmental questions by connecting physical processes with the decisions people make about them. My university teaching so far has been as a Graduate Teaching Assistant at the University of Guelph (September 2022–April 2024), where I led laboratories and supported assessment in undergraduate physical geography and GIS courses. I have not yet been an instructor of record.
+I teach environmental questions by connecting physical processes with the decisions people make about them. My university teaching so far has been as a Graduate Teaching Assistant at the University of Guelph (September 2022–April 2024), where I led laboratories and supported assessment in undergraduate physical geography and GIS courses.
 
 <nav class="page-shortcuts" aria-label="Teaching sections"><a href="#teaching-philosophy">Philosophy</a><a href="#teaching-experience">Experience</a><a href="#teaching-effectiveness">Student feedback</a><a href="#courses-i-can-teach">Courses I can teach</a><a href="#mentoring">Mentoring</a><a href="#teaching-materials">Materials</a></nav>
 
@@ -35,7 +35,7 @@ My responsibilities were leading laboratories and seminars, student consultation
 <tr><th scope="row">GEOG*3000 Fluvial Processes</th><td>Third year</td><td>Laboratory support, grading and student consultation.</td></tr>
 </tbody></table></div>
 
-<p class="case-note">The roles for GEOG&ast;3480 and GEOG&ast;1300 follow the assignment-of-work agreements and feedback reports for those terms. The other entries summarise the responsibilities recorded in my CV.</p>
+<p class="case-note">The roles for GEOG&ast;3480 and GEOG&ast;1300 follow the assignment-of-work agreements and feedback reports for those terms. The other entries summarize the responsibilities recorded in my CV.</p>
 
 Outside the university, I designed and delivered training for staff and stakeholders in GIS, climate adaptation and environmental management during my work at BRAC and ICCCAD.
 
@@ -60,22 +60,22 @@ Feedback from my first winter of lab teaching (GEOG\*1300, Winter 2023) was more
 
 ## Courses I can teach {#courses-i-can-teach}
 
-<div class="cards three compact-cards teach-levels"><article class="research-card"><p class="status-label">Demonstrated in the classroom</p><h3>Ready to teach now</h3><ul><li>Introductory mapping and GIS</li><li>GIS and spatial analysis</li><li>Introductory physical geography and the biophysical environment</li><li>Geomorphology and fluvial processes (laboratory components)</li></ul></article><article class="research-card"><p class="status-label">Grounded in research and practice</p><h3>Prepared to develop</h3><ul><li>Watershed hydrology and water quality</li><li>Environmental and hydrological modelling</li><li>Agricultural sustainability and conservation planning</li><li>Climate change adaptation and environmental decision-making</li><li>Research methods and spatial statistics</li></ul></article><article class="research-card"><p class="status-label">Developing</p><h3>Growing areas</h3><ul><li>Remote sensing and Earth observation</li><li>GeoAI and spatial data science</li></ul><p>I have completed professional training in these areas and am building research experience before I would offer them as full courses.</p></article></div>
+<div class="cards three compact-cards teach-levels"><article class="research-card"><p class="status-label">Demonstrated in the classroom</p><h3>Ready to teach now</h3><ul><li>Introductory mapping and GIS</li><li>GIS and spatial analysis</li><li>Introductory physical geography and the biophysical environment</li><li>Geomorphology and fluvial processes (laboratory components)</li></ul></article><article class="research-card"><p class="status-label">Grounded in research and practice</p><h3>Prepared to develop</h3><ul><li>Watershed hydrology and water quality</li><li>Environmental and hydrological modelling</li><li>Agricultural sustainability and conservation planning</li><li>Climate change adaptation and environmental decision-making</li><li>Research methods and spatial statistics</li></ul></article><article class="research-card"><p class="status-label">Developing</p><h3>Growing areas</h3><ul><li>Remote sensing and Earth observation</li><li>GeoAI and spatial data science</li></ul><p>I have completed professional training in these areas and am building research experience in them.</p></article></div>
 
-The first group rests on courses I have supported as a teaching assistant. The second rests on my research and professional record; I have not yet taught these as courses. At graduate level I could contribute to seminars on environmental modelling, spatial decision support and research design.
+The first group rests on courses I have supported as a teaching assistant. The second draws on my research and professional record. At graduate level I could contribute to seminars on environmental modelling, spatial decision support and research design.
 
 ## Mentoring {#mentoring}
 
-I have not yet formally supervised graduate students. My mentoring experience so far comes from four settings: mentoring a summer research student in our research group at Guelph; one-to-one support for undergraduates in labs and office hours; guiding junior colleagues' research papers, policy briefs and reports while coordinating the research portfolio at ICCCAD; and staff and stakeholder training at BRAC and ICCCAD. In 2023 I represented graduate students on a University of Guelph faculty search committee, which showed me how departments weigh teaching and mentoring.
+My mentoring experience comes from four settings: mentoring a summer research student in our research group at Guelph; one-to-one support for undergraduates in labs and office hours; guiding junior colleagues' research papers, policy briefs and reports while coordinating the research portfolio at ICCCAD; and staff and stakeholder training at BRAC and ICCCAD. In 2023 I represented graduate students on a University of Guelph faculty search committee, which showed me how departments weigh teaching and mentoring.
 
 <div class="evidence-panel mentoring-case"><p class="eyebrow">Research mentoring · Summer 2025 · University of Guelph</p><h3>From summer student to co-author</h3><p>From May 2025 I mentored Mckenna Thompson, a summer research student in our group. She worked with me on data preparation, fieldwork and GIS analysis for my field-level precision-conservation study, and is a co-author of the resulting paper in <em>International Soil and Water Conservation Research</em> (2026, <a href="https://doi.org/10.1016/j.iswcr.2026.100668">doi:10.1016/j.iswcr.2026.100668</a>). She is now an M.Sc. student in Earth Sciences at the University of Waterloo.</p></div>
 
 <figure class="feedback-card"><blockquote>“I had the opportunity of seeing his work on a project from the very early planning stages through to its completion. … It’s been a pleasure learning from you, Zion!”</blockquote><figcaption>Mckenna Thompson, summer research student, 2025 · LinkedIn recommendation, September 2025</figcaption></figure>
 
-As a supervisor I would build on that experience: give students a defined question within the [research program](research.qmd#five-year-program), early experience with real partner data, regular written feedback, and authorship when their contribution earns it. I would expect to learn the formal role with guidance from experienced colleagues.
+As a supervisor I would build on that experience: give students a defined question within the [research program](research.qmd#five-year-program), early experience with real partner data, regular written feedback, and authorship when their contribution earns it.
 
 ## Teaching materials {#teaching-materials}
 
-A teaching dossier, the complete student feedback reports summarised above, and a sample course outline are available on request. They are not posted here because the full evaluation reports contain other people's information and comments about course design.
+A teaching dossier, the complete student feedback reports summarized above, and a sample course outline are available on request. They are not posted here because the full evaluation reports contain other people's information and comments about course design.
 
 [Request teaching materials →](contact.qmd){.button .primary} [Academic CV →](cv.qmd){.button .secondary}
