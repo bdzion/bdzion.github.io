@@ -4,7 +4,7 @@ description: "Contact Md Bodrud-Doza at the University of Guelph for research an
 page-layout: full
 ---
 
-I welcome inquiries about research collaboration, grant development, graduate student research, teaching, and applied environmental projects. My interests span agricultural landscapes, water quality, conservation planning, and GeoAI (AI for geographic data). Search committees are welcome to request my teaching dossier and supporting documents.
+I welcome inquiries about research partnerships, grant proposals, graduate research and teaching. For a joint project on water quality, agricultural landscapes or food system resilience, please include the research question and the region you have in mind.
 
 <div class="contact-panel"><p class="eyebrow">Institutional email</p><a class="email-link" id="contact-email" href="mailto:mbodrudd@uoguelph.ca">mbodrudd@uoguelph.ca</a><button class="copy-button" type="button" data-copy-target="contact-email" hidden>Copy email address</button><span class="copy-status" role="status" aria-live="polite"></span><p><a href="https://geg.uoguelph.ca/">Department of Geography, Environment and Geomatics</a><br><a href="https://www.uoguelph.ca/">University of Guelph</a><br>Guelph, Ontario, Canada</p></div>
 

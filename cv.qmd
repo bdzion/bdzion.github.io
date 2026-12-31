@@ -4,7 +4,7 @@ description: "Education, research appointments, teaching, and professional exper
 page-layout: full
 ---
 
-Environmental scientist and geographer specializing in agricultural water quality, precision conservation, watershed modelling, and geospatial decision support. This page summarizes the record. Three versions are available to download, all updated December 2026.
+My work spans agricultural water quality, geospatial modelling and food system resilience. The three CVs below were updated in December 2026.
 
 <ul class="case-links cv-downloads"><li><span class="status-label">10 pages</span><a href="assets/Md_Bodrud_Doza_Academic_CV.pdf?v=20261231">Full academic CV (PDF)</a><span>The complete record, with all publications.</span></li><li><span class="status-label">3 pages</span><a href="assets/Md_Bodrud_Doza_Short_CV.pdf?v=20261231">Short CV (PDF)</a><span>Appointments, selected publications, funding and teaching, for applications and introductions.</span></li><li><span class="status-label">2 pages</span><a href="assets/Md_Bodrud_Doza_Resume.pdf?v=20261231">Résumé (PDF)</a><span>Skills and results, for government, agency and industry roles.</span></li></ul>
 
@@ -14,7 +14,7 @@ Environmental scientist and geographer specializing in agricultural water qualit
 
 For introductions, programs and speaker notes.
 
-<div class="bio-panel"><p id="short-bio">Md Bodrud-Doza is a Postdoctoral Scholar in the Department of Geography, Environment and Geomatics at the University of Guelph, Canada. His research combines watershed modelling, geospatial analysis and machine learning to identify where agricultural conservation practices can most improve water quality. He holds a PhD in Geography from the University of Guelph (2026) and has published widely on water quality, precision conservation and climate resilience. Before his doctorate he spent six years in climate-adaptation research and program management in Bangladesh with BRAC and the International Centre for Climate Change and Development.</p><button class="copy-button" type="button" data-copy-target="short-bio" hidden>Copy biography</button><span class="copy-status" role="status" aria-live="polite"></span></div>
+<div class="bio-panel"><p id="short-bio">Md Bodrud-Doza is a Postdoctoral Scholar in the Department of Geography, Environment and Geomatics at the University of Guelph, Canada. He combines watershed modelling, geospatial analysis and machine learning to study agricultural water quality and conservation in the Great Lakes basin. His emerging research examines food system resilience and anticipatory decision-making in Canada. He holds a PhD in Geography from the University of Guelph (2026) and has published widely on water quality, precision conservation and climate resilience. Before his doctorate he spent six years in climate-adaptation research and program management in Bangladesh with BRAC and the International Centre for Climate Change and Development.</p><button class="copy-button" type="button" data-copy-target="short-bio" hidden>Copy biography</button><span class="copy-status" role="status" aria-live="polite"></span></div>
 
 ## Education
 

@@ -87,8 +87,30 @@ document.addEventListener('DOMContentLoaded', () => {
     yearButtons.forEach(b => b.setAttribute('aria-pressed', String(year.value === b.dataset.year)));
   }
   [search, topic, author, year, category, view].forEach(control => control.addEventListener('input', filter));
+  // A search started above the chart always spans the full record.
+  const lookup = document.getElementById('publication-lookup');
+  const termInput = document.getElementById('lookup-term');
+  function searchAll(value) {
+    search.value = value;
+    [topic, author, year, category, view].forEach(control => control.value = '');
+    filter();
+  }
+  if (lookup && termInput) {
+    lookup.hidden = false;
+    lookup.addEventListener('submit', event => {
+      event.preventDefault();
+      searchAll(termInput.value.trim());
+      const record = document.getElementById('publication-record');
+      record.setAttribute('tabindex', '-1');
+      record.focus({preventScroll: true});
+      record.scrollIntoView({block: 'start'});
+    });
+    search.addEventListener('input', () => { termInput.value = search.value; });
+  }
   document.getElementById('pub-reset').addEventListener('click', () => {
-    search.value = ''; [topic, author, year, category, view].forEach(control => control.value = ''); filter(); search.focus();
+    if (termInput) termInput.value = '';
+    searchAll('');
+    search.focus();
   });
   if (quick) {
     quick.hidden = false;

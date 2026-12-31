@@ -69,7 +69,7 @@ def source(name):return (output/name).read_text(encoding='utf-8')
 for name in expected-{'404.html'}:
     for target in ['research.html','publications.html','teaching.html','cv.html','contact.html']:
         if not any(urlsplit(l).path.endswith(target) for l in page(name).links):errors.append(f'{name}: primary navigation is missing {target}')
-required_ids={'index.html':{'problem-to-solution','career-path'},'research.html':{'research-pillars','four-connected-research-areas','current-and-developing-projects','current-project-healthy-lake-huron','five-year-program','case-studies','code-and-tools','area-observe','area-understand','area-design','area-learn'},'projects.html':{'precision-conservation','healthy-lake-huron','food-system-stress-testing','environmental-intelligence'},'teaching.html':{'teaching-philosophy','teaching-experience','teaching-effectiveness','courses-i-can-teach','mentoring','teaching-materials'},'experience.html':{'teaching-and-mentoring','academic-applied-research','climate-development-leadership'},'cv.html':{'selected-awards','teaching','academic-service','short-biography','short-bio','professional-experience'},'contact.html':{'contact-email'}}
+required_ids={'index.html':{'problem-to-solution','career-path','research-program','research-case-studies','selected-publications','updates'},'research.html':{'research-pillars','four-connected-research-areas','current-and-developing-projects','current-project-healthy-lake-huron','five-year-program','case-studies','code-and-tools','area-observe','area-understand','area-design','area-learn'},'projects.html':{'precision-conservation','healthy-lake-huron','food-system-stress-testing','environmental-intelligence'},'teaching.html':{'teaching-philosophy','teaching-experience','teaching-effectiveness','courses-i-can-teach','mentoring','teaching-materials'},'experience.html':{'career-path','teaching-and-mentoring','academic-applied-research','climate-development-leadership'},'cv.html':{'selected-awards','teaching','academic-service','short-biography','short-bio','professional-experience'},'contact.html':{'contact-email'}}
 for name,ids in required_ids.items():
     if not ids.issubset(page(name).ids):errors.append(f'{name}: missing section anchors {sorted(ids-page(name).ids)}')
 # Statements that keep roles and project status accurate must not be dropped silently.
@@ -106,13 +106,19 @@ summary=f"{len(journal_records)} peer-reviewed journal articles, {sum(p['first_a
 chart_years={p['year'] for p in records if p['category'] in ('First-Authored Articles','Co-Authored Articles','Book Chapters') and p['year'] is not None}
 assert publication_page.count('<li data-year=')==max(chart_years)-min(chart_years)+1,'Publication chart does not cover every year'
 assert publication_page.count('data-topic=')==5 and 'class="quick-filters"' in publication_page,'Missing publication quick filters'
-for name in ['index.html','cv.html']:
+for name in ['publications.html','cv.html']:
     assert summary in (output/name).read_text(encoding='utf-8'),f'{name}: publication summary does not match publications.json'
 for name in ['Academic_CV','Short_CV','Resume']:
     cv_pdf=output/f'assets/Md_Bodrud_Doza_{name}.pdf'
     assert cv_pdf.exists() and cv_pdf.read_bytes().startswith(b'%PDF-'), f'Missing CV download {name}'
+# Check the revised landing pages and keep search ahead of the annual chart.
+assert publication_page.index('id="publication-lookup"') < publication_page.index('<li data-year='), 'Publication search must precede chart'
+assert 'I am a geographer who builds' not in home and 'Funding goes where it helps most' not in home, 'Outdated homepage claims'
+assert 'Request teaching materials' not in source('teaching.html') and 'sample course outline' not in source('teaching.html'), 'Unavailable teaching materials'
+assert home.count('10.1016/j.jenvman.2026.131491') == 1, 'Feature the Medway Creek paper once'
+assert 'Journal article ·' not in home, 'Keep journal articles in the publications section'
 # Citation metrics must always carry their source and date.
-for name in ['index.html','cv.html']:
+for name in ['publications.html','cv.html']:
     assert re.search(r'citations, h-index \d+ \(<a [^>]*>Google Scholar</a>, \d+ \w+ \d{4}\)',(output/name).read_text(encoding='utf-8')),f'{name}: citation metrics need a source and date'
 if errors:raise SystemExit('\n'.join(errors))
 print(f'Passed: {len(pages)} pages, internal links and anchors, headings, alt text, metadata, and {len(records)} publication records')

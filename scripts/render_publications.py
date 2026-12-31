@@ -26,8 +26,17 @@ def item(p,featured=False):
  citation=re.sub(r'Bodrud-?[Dd]oza(?:,?\s*M\.?)?',lambda m:'<strong>'+m[0]+'</strong>',e(p['citation']))
  return f'<article class="publication-entry" {attrs}><p class="citation">{citation}</p><div class="publication-meta">{badge}{link}</div></article>'
 featured=[p for p in records if p.get('featured')]
-for name,subset in [('featured.html',featured),('featured-home.html',featured[:3])]:
- (root/'_includes'/name).write_text(('<div class="featured-grid home-featured">' if name=='featured-home.html' else '<div class="featured-grid">')+''.join(item(p,True) for p in subset)+'</div>',encoding='utf-8')
+(root/'_includes/featured.html').write_text('<div class="featured-grid">'+''.join(item(p,True) for p in featured)+'</div>',encoding='utf-8')
+# The study in the homepage figure already has a direct link to its paper.
+home_papers = [p for p in featured if p['doi'] != '10.1016/j.jenvman.2026.131491'][:3]
+home_items = []
+for paper in home_papers:
+    home_items.append(
+        f'<li><div><span>{e(paper["journal"])} · {e(paper["year"])}</span>'
+        f'<h3><a href="{e(paper["url"])}" target="_blank" rel="noopener noreferrer">{e(paper["title"])}</a></h3>'
+        f'</div><p>{e(paper["contribution"])}</p></li>'
+    )
+(root/'_includes/featured-home.html').write_text('<ul class="home-papers">'+''.join(home_items)+'</ul>',encoding='utf-8')
 # One factual sentence, counted from the records so it cannot drift from the list.
 journal=[p for p in records if p['category'] in ('First-Authored Articles','Co-Authored Articles')]
 first=sum(1 for p in journal if p['first_authored'])

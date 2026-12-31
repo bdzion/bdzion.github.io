@@ -4,7 +4,13 @@ description: "Academic, watershed, NGO, consulting, and leadership experience co
 page-layout: full
 ---
 
-My professional experience spans academia, watershed management, international development, consulting, and organizational leadership. Across these settings, I connect environmental evidence with practical decisions. I spent several years developing and running climate-adaptation programs. That is why I consider feasibility and local priorities in my research. This experience also shapes how I approach partnerships, proposal development and teaching.
+Before my PhD, I spent six years working on climate adaptation in Bangladesh with the International Centre for Climate Change and Development (ICCCAD) and BRAC. I coordinated research partnerships at ICCCAD and co-led BRAC’s accreditation to the Green Climate Fund.
+
+That experience shapes how I approach conservation planning in Ontario. Alongside estimates of nutrient loss, I consider which practices farmers and conservation staff see as feasible.
+
+## Career path {#career-path}
+
+<ol class="career-path"><li><span class="path-years">2010–2014</span><strong>Environmental sciences</strong><span>BSc and MSc, Jahangirnagar University. Groundwater quality, GIS and geostatistics.</span></li><li><span class="path-years">2016–2018</span><strong>Adaptation research</strong><span>Research Officer, ICCCAD. Climate-adaptation and policy research.</span></li><li><span class="path-years">2018–2022</span><strong>Program leadership</strong><span>BRAC and ICCCAD. Climate-resilience programs, partnerships and proposals.</span></li><li><span class="path-years">2022–2026</span><strong>PhD in Geography</strong><span>University of Guelph. Precision conservation in tile-drained watersheds.</span></li><li class="path-now"><span class="path-years">2026–present</span><strong>Postdoctoral Scholar</strong><span>University of Guelph. Healthy Lake Huron monitoring, modelling and decision support.</span></li></ol>
 
 <nav class="page-shortcuts" aria-label="Experience sections"><a href="#academic-applied-research">Academic &amp; Applied Research</a><a href="#climate-development-leadership">Climate, Development &amp; Leadership</a><a href="#teaching-and-mentoring">Teaching &amp; Mentoring</a></nav>
 
