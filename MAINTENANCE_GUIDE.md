@@ -17,7 +17,7 @@ Edit the appointment and affiliation in `index.qmd`, then the corresponding entr
 
 ### Adjust the homepage headshot
 
-The full original portrait remains in `assets/portrait.webp`. The homepage displays it inside a square `headshot-frame` and uses CSS to focus on the head and shoulders. In `styles.css`, find `.headshot-frame img`: `object-position` controls the crop position and `scale(1.7)` controls the zoom. Make small adjustments, preview desktop and phone, then commit. Keep the wrapper in `index.qmd`; do not change the original image's width/height attributes unless replacing the image itself.
+The image at `assets/portrait.webp` uses a responsive crop. Adjust `.academic-home .headshot-frame` and its image in `styles.css`. Preview the face at phone, tablet and desktop widths.
 
 ### Homepage Updates
 
@@ -25,7 +25,7 @@ The full original portrait remains in `assets/portrait.webp`. The homepage displ
 1. Edit `updates.json`. Copy one complete object, keeping commas between objects.
 2. Supply `date` as `YYYY-MM-DD`, plus `type`, `publisher`, `title`, a brief original `summary`, and the public HTTPS `url`.
 3. Verify the title and publication date at the publisher. Do not confuse the article date with the date you add it.
-4. The homepage automatically shows only the three newest entries, sorted by their verified publication dates. Older entries can remain in `updates.json`; they are preserved but not shown in the homepage list.
+4. The homepage automatically shows only the three newest entries other than journal articles, sorted by their verified publication dates. Older entries can remain in `updates.json`; they are preserved but not shown in the homepage list.
 5. Render and check the links. Do not edit `_includes/updates.html`; `scripts/render_updates.py` regenerates it.
 
 ## C. Update the four Research Lab areas
@@ -89,7 +89,7 @@ Do not edit the generated publication includes (`_includes/featured.html` and `_
 
 ## H. Mark or unmark featured papers
 
-Set `"featured": true` or `false`. Cards follow JSON order; Home displays the first three featured papers. Supply `title` for featured records. Optional card fields are:
+Set `"featured": true` or `false`. Cards follow JSON order; Home displays the first three featured papers after excluding the study shown in the figure. Supply `title` for featured records. Optional card fields are:
 
 ```json
 "title": "Exact published title",
@@ -166,7 +166,7 @@ Never upload the original private Word CV, home address, private phone numbers, 
 ## K. Maintain teaching and selected feedback
 
 
-The main teaching account lives in `teaching.qmd`; Home, the web CV and Experience link there. Experience keeps a short summary under the `#teaching-and-mentoring` anchor so older links still work. Keep documented GTA responsibilities distinct from future teaching interests and goals. Replace quotes only with accurately attributed feedback from your own evaluations. The sample teaching dossier (by another scholar) is a structural reference; its courses, certifications, syllabi, and student comments do not belong in your record.
+The main teaching account lives in `teaching.qmd`; Home, the web CV and Experience link there. Experience keeps a short summary under the `#teaching-and-mentoring` anchor so older links still work. Keep the teaching page focused on documented experience and feedback. Do not offer unavailable teaching materials. Keep documented GTA responsibilities distinct from future teaching interests and goals. Replace quotes only with accurately attributed feedback from your own evaluations. The sample teaching dossier (by another scholar) is a structural reference; its courses, certifications, syllabi, and student comments do not belong in your record.
 
 Use a small number of short anonymous quotes from your own evaluations, each with course and term. Rating counts must be copied from the official feedback report and state the number of respondents; the Winter 2024 GEOG*3480 figures are 14/14, 13/14, 13/14 and 11/14. Do not publish evaluation screenshots or the full reports: they include comments about instructors and course design. The course table lists what you supported as a Graduate Teaching Assistant. The owner confirmed on 12 November 2026 that this includes both GEOG*1300 and GEOG*1350. Keep the table as it is; change "instructor of record" wording only after you hold such an appointment, and update `required_text` in `scripts/check_site.py` at the same time. "Courses I can teach" has three groups (demonstrated, grounded in research, developing): move an item up only when the record supports it.
 
@@ -284,13 +284,13 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 **Navigation.** `_quarto.yml` holds the five primary links (Research, Publications, Teaching, CV, Contact) and the footer links (Case studies, Experience, Collaboration). Keep the primary list short; add secondary pages to the footer.
 
-**Homepage.** `index.qmd` runs in this order: hero with two buttons, the four-item glance strip, three pillar cards, case-study links, selected publications, the teaching/recognition/service cards, Updates, contact. The "Scholarly record" item is generated from `publications.json`; do not type the counts by hand.
+**Homepage.** Keep the introduction, featured study, research themes, current projects, selected publications, teaching, experience, public writing and collaboration links concise. Keep the two main project links beside the short CV. The detailed career path belongs on Experience.
 
 **Research pillars and status ledger.** In `research.qmd`, each pillar ends with an "Evidence" line. Keep it literal: say what is published, what is funded, and what is not. The "Status of the work" ledger has four groups: Completed · published, Active · funded, Submitted · decision pending, Developing ideas. When a proposal is decided, move its item to the right group (or delete it) and update `collaboration.qmd`, `cv.qmd` and `projects.qmd` together. The five-year section is a plan; keep it worded as one.
 
 **Case studies.** `projects.qmd` uses the same rows for every case study (question, why it matters, methods, my role, findings or progress, relevance, links, what comes next). For the Healthy Lake Huron project, move an item from "Planned deliverables" to a findings row only after it is delivered or published, and cite it. Do not add figures or maps from published papers unless the licence allows reuse and you credit the source; if you add an image, add it to the allowed-image list in `scripts/check_site.py` and to `assets/images/manifest.json`.
 
-**Selected publications.** `publications.json` should have four to eight records with `"featured": true`, each with `title`, `journal` and a one-sentence `contribution` that the paper itself supports. Home shows the first three in file order. Since December 2026 there are eight: the six doctoral precision-conservation papers, then one groundwater and one climate-adaptation paper. When a paper is added or removed, update the hard-coded paper counts on Home, Research, Projects (case study A), Publications ("The first six…") and the web CV.
+**Selected publications.** `publications.json` should have four to eight records with `"featured": true`, each with `title`, `journal` and a one-sentence `contribution` that the paper itself supports. Home shows the first three in file order after excluding the study shown in the figure. Since December 2026 there are eight: the six doctoral precision-conservation papers, then one groundwater and one climate-adaptation paper. When a paper is added or removed, update the hard-coded paper counts on Home, Research, Projects (case study A), Publications ("The first six…") and the web CV.
 
 **Accuracy statements.** `scripts/check_site.py` fails the build if certain sentences disappear (see `required_text`). They are there so that status and role wording is changed on purpose. When the facts change, edit the page and the phrase in the same pull request.
 
@@ -298,11 +298,11 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 ## V. Maintain the homepage hooks, visuals and interactive features
 
-**Homepage introduction.** The hero in `index.qmd` has one serif lead sentence (the hook) and one paragraph that introduces you. Keep both concrete: say what the research does and why your background is unusual. "Decision science, from problem to solution" has three items: the problem, what I do, why it matters. The closing panel is the invitation to make contact.
+**Homepage introduction.** Distinguish the current watershed work from the emerging food systems research. The Medway Creek figure shows numbers of fields by modelled export pattern, not shares of nutrient loss. Keep the four counts and corresponding grid proportions in `styles.css` consistent with [the study](https://doi.org/10.1016/j.jenvman.2026.131491). If the study changes, update the DOI exclusions in the renderer and the homepage checks together.
 
 **Field photograph.** `assets/images/research/field-monitoring-site.webp` (1600 x 960, no EXIF) comes from `field monitoring site.JPG` and appears on Home and at the top of case study A. It shows no identifiable people. The captions do not name a location; add one only if you can confirm it. To replace it, export a new WebP at the same path and update `assets/images/manifest.json`. The image policy in `scripts/check_site.py` lists exactly which images each page may show; add a new image there on purpose.
 
-**Career path.** The five-step path on Home (`<ol class="career-path">`) must agree with Experience and the CV. Add a step when your position changes and move the `path-now` class to it.
+**Career path.** The five-step path on Experience (`<ol class="career-path">`) must agree with Experience and the CV. Add a step when your position changes and move the `path-now` class to it.
 
 **Method diagram.** `<ol class="method-flow">` in `projects.qmd` shows the five stages of the PhD research. Keep it to methods the thesis and papers actually used.
 
@@ -314,6 +314,6 @@ Do not require the `deploy` job before merging: it runs only after changes reach
 
 **Behaviour without JavaScript.** All content stays readable. The chart shows as labelled bars, and the copy buttons, quick filters, section highlighting and back-to-top button simply do not appear. Motion respects the reduced-motion setting.
 
-**Publications introduction.** `publications.qmd` opens with a statement of how the research evolved and the journey photograph, then the by-year chart. The article counts appear on Home and the CV page only.
+**Publications introduction.** Keep the search and section links above the chart. Publications and CV share the generated article counts and dated Scholar metrics. The timeline includes the journey photograph.
 
 **Professional experience on the CV page.** `cv.qmd#professional-experience` lists the seven roles outside the university, each with a link to the organisation's official site. It repeats the roles in `experience.qmd` in shorter form; when a role, date or link changes, edit both pages and the master CV.

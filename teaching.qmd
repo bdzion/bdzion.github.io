@@ -8,7 +8,7 @@ page-layout: full
 
 I teach environmental questions by connecting physical processes with the decisions people make about them. My university teaching so far has been as a Graduate Teaching Assistant at the University of Guelph (September 2022–April 2024), where I led laboratories and supported assessment in undergraduate physical geography and GIS courses.
 
-<nav class="page-shortcuts" aria-label="Teaching sections"><a href="#teaching-philosophy">Philosophy</a><a href="#teaching-experience">Experience</a><a href="#teaching-effectiveness">Student feedback</a><a href="#courses-i-can-teach">Courses I can teach</a><a href="#mentoring">Mentoring</a><a href="#teaching-materials">Materials</a></nav>
+<nav class="page-shortcuts" aria-label="Teaching sections"><a href="#teaching-philosophy">Philosophy</a><a href="#teaching-experience">Experience</a><a href="#teaching-effectiveness">Student feedback</a><a href="#courses-i-can-teach">Courses I can teach</a><a href="#mentoring">Mentoring</a></nav>
 
 ## Teaching philosophy {#teaching-philosophy}
 
@@ -72,10 +72,6 @@ My mentoring experience comes from four settings: mentoring a summer research st
 
 <figure class="feedback-card"><blockquote>“I had the opportunity of seeing his work on a project from the very early planning stages through to its completion. … It’s been a pleasure learning from you, Zion!”</blockquote><figcaption>Mckenna Thompson, summer research student, 2025 · LinkedIn recommendation, September 2025</figcaption></figure>
 
-As a supervisor I would build on that experience: give students a defined question within the [research program](research.qmd#five-year-program), early experience with real partner data, regular written feedback, and authorship when they contribute substantially to a paper.
+As a supervisor, I would help each student define a question within the [research program](research.qmd#five-year-program), work with partner data and develop a manuscript. I would provide regular written feedback and offer co-authorship for substantial contributions.
 
-## Teaching materials {#teaching-materials}
-
-A teaching dossier, the complete student feedback reports summarized above, and a sample course outline are available on request. They are not posted here because the full evaluation reports contain other people's information and comments about course design.
-
-[Request teaching materials →](contact.qmd){.button .primary} [Academic CV →](cv.qmd){.button .secondary}
+<div id="teaching-materials" class="home-links"><a href="cv.qmd#teaching">Teaching experience on my CV →</a><a href="contact.qmd">Contact me about teaching →</a></div>
