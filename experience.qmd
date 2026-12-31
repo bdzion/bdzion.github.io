@@ -4,7 +4,7 @@ description: "Academic, watershed, NGO, consulting, and leadership experience co
 page-layout: full
 ---
 
-My professional experience spans academia, watershed management, international development, consulting, and organizational leadership. Across these settings, I connect environmental evidence with practical decisions. The years I spent developing and running climate-adaptation programs are why my research treats feasibility and local priorities as part of the science, and they inform how I approach partnerships, proposal development and teaching.
+My professional experience spans academia, watershed management, international development, consulting, and organizational leadership. Across these settings, I connect environmental evidence with practical decisions. I spent several years developing and running climate-adaptation programs. That is why I consider feasibility and local priorities in my research. This experience also shapes how I approach partnerships, proposal development and teaching.
 
 <nav class="page-shortcuts" aria-label="Experience sections"><a href="#academic-applied-research">Academic &amp; Applied Research</a><a href="#climate-development-leadership">Climate, Development &amp; Leadership</a><a href="#teaching-and-mentoring">Teaching &amp; Mentoring</a></nav>
 

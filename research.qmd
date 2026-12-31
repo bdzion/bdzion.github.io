@@ -51,7 +51,7 @@ Each item below is labelled by what it is: finished and published, funded and un
 
 ## A five-year research program {#five-year-program}
 
-This is a plan, not a record. It shows how the published foundation and the current project could grow into an independent program, in steps that each produce results on their own.
+This is a plan for future work. It shows how the published foundation and the current project could grow into an independent program, in steps that each produce results on their own.
 
 <ol class="plan-phases">
 <li><p class="eyebrow">Years 1–2 · Consolidate</p><h3>From watershed evidence to transferable tools</h3><p>Complete the Healthy Lake Huron project and publish its monitoring, modelling and indicator results. Test whether the field-prioritization approach from my PhD transfers to other Great Lakes watersheds with different drainage and data conditions.</p></li>
@@ -59,11 +59,11 @@ This is a plan, not a record. It shows how the published foundation and the curr
 <li><p class="eyebrow">Years 3–5 · Integrate</p><h3>Adaptive, multi-benefit decision support</h3><p>Bring monitoring, prediction and planning into decision tools that weigh water quality with production, cost and climate risk, developed with conservation agencies and producers. Begin comparative work on food-system resilience, including Canada–Bangladesh comparisons.</p></li>
 </ol>
 
-Why this is achievable: the first step is already funded and under way; the methods in the second build on tools I already use; and the third relies on partnerships with conservation authorities and on my earlier experience developing programs with agencies and communities. I plan to seek federal, provincial and partner-linked funding to support it.
+I believe this plan is achievable because the first step is already funded and under way, the methods in the second build on tools I already use, and the third builds on partnerships with conservation authorities and on my earlier experience developing programs with agencies and communities. I plan to seek federal, provincial and partner-linked funding to support it.
 
 ## Case studies {#case-studies}
 
-<ul class="case-links"><li><span class="status-label">Completed · published</span><a href="projects.qmd#precision-conservation">Precision conservation in tile-drained agricultural watersheds</a><span>The problem, methods, published findings and my role in the PhD research.</span></li><li><span class="status-label active">Active · Mitacs Accelerate</span><a href="projects.qmd#healthy-lake-huron">Healthy Lake Huron: monitoring, modelling and conservation decision support</a><span>Partner roles, methods, workplan and planned deliverables.</span></li><li><span class="status-label">Public prototype</span><a href="projects.qmd#food-system-stress-testing">Food-system stress testing with the Arrell Food Institute</a><span>How shocks spread, how buffers absorb them, and what acting early could save.</span></li><li><span class="status-label">Developing</span><a href="projects.qmd#environmental-intelligence">Environmental intelligence and resilient agricultural landscapes</a><span>The research questions behind the longer-term program.</span></li></ul>
+<ul class="case-links"><li><span class="status-label">Completed · published</span><a href="projects.qmd#precision-conservation">Precision conservation in tile-drained agricultural watersheds</a><span>The problem, methods, published findings and my role in the PhD research.</span></li><li><span class="status-label active">Active · Mitacs Accelerate</span><a href="projects.qmd#healthy-lake-huron">Healthy Lake Huron: monitoring, modelling and conservation decision support</a><span>Partner roles, methods, workplan and planned deliverables.</span></li><li><span class="status-label">Public prototype</span><a href="projects.qmd#food-system-stress-testing">Food-system stress testing with the Arrell Food Institute</a><span>How shocks spread, how buffers absorb them, and how acting early could reduce losses.</span></li><li><span class="status-label">Developing</span><a href="projects.qmd#environmental-intelligence">Environmental intelligence and resilient agricultural landscapes</a><span>The research questions behind the longer-term program.</span></li></ul>
 
 ## Code and tools {#code-and-tools}
 
