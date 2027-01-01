@@ -32,7 +32,7 @@ The image at `assets/portrait.webp` uses a responsive crop. Adjust `.academic-ho
 
 
 1. Open `research.qmd` on GitHub and click Edit.
-2. Find `<div class="framework research-framework">`. Each `<li id="area-...">` contains an action label (OBSERVE, UNDERSTAND, PLAN, DECIDE & LEARN), an area title, a plain-language question, and a short explanation.
+2. Find `<div class="framework research-framework">`. Each `<li id="area-...">` contains an action label (OBSERVE, UNDERSTAND, PLAN, DECIDE & LEARN), an area title, a short question, and a short explanation.
 3. Edit those words while preserving the four IDs (`area-observe`, `area-understand`, `area-design`, `area-learn`). The return link relies on the first ID.
 4. Keep GeoAI and Earth observation described as growing directions below the framework. Commit, check Actions, then inspect desktop and phone layouts.
 
@@ -172,7 +172,7 @@ Use a small number of short anonymous quotes from your own evaluations, each wit
 
 **Mentoring.** The Mentoring section names one mentee, Mckenna Thompson (summer research student, 2025; co-author of the 2026 *International Soil and Water Conservation Research* paper, doi:10.1016/j.iswcr.2026.100668). Her quote is a short excerpt from her public LinkedIn recommendation (September 2025), attributed to her by name. She agreed to be named and quoted (confirmed by the owner, 14 November 2026); her role was data preparation, fieldwork and GIS analysis. Unlike the anonymous evaluation quotes, a named quote needs the person's agreement; remove it if she asks, and update her current position if it changes. Mentoring a summer student is not formal supervision, so keep calling it mentoring until you hold a formal supervisory role.
 
-**Plain-language aids.** Each case study in `projects.qmd` opens with an "In brief" box (`<div class="in-brief">`) of two or three sentences in everyday words; keep its status consistent with the case-status line beneath it. `research.qmd` has a collapsible "Key terms in plain language" panel (`#key-terms`), linked from the case-studies introduction. Add a term there when a new technical word appears in a summary or case study.
+**Summaries and key terms.** Each case study in `projects.qmd` opens with an "In brief" box (`<div class="in-brief">`) of two or three sentences in everyday words; keep its status consistent with the case-status line beneath it. `research.qmd` has a collapsible "Key terms" panel (`#key-terms`), linked from the case-studies introduction. Add a term there when a new technical word appears in a summary or case study.
 
 ## L. Update collaboration and project status
 
